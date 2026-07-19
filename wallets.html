@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ORA | المحافظ الرجالية</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/logo.png" alt="ORA">
+        </a>
+    </div>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="watches.html">الساعات</a>
+        <a class="active" href="wallets.html">المحافظ</a>
+        <a href="perfumes.html">البرفيومات</a>
+        <a href="offers.html">العروض</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a class="admin-btn" href="login.html">الأدمن</a>
+    </nav>
+
+</header>
+
+<section class="page-title">
+
+    <h1>المحافظ الرجالية</h1>
+
+    <p>
+        مجموعة مميزة من المحافظ الجلدية الرجالية بأفضل الخامات والأسعار.
+    </p>
+
+</section>
+
+<div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="ابحث عن محفظة..."
+        onkeyup="searchProducts()">
+
+</div>
+
+<section id="products" class="products-grid">
+
+    <!-- المنتجات هتظهر تلقائياً -->
+
+</section>
+
+<div class="image-modal" id="imageModal">
+    <img id="modalImage" src="" alt="Product">
+</div>
+
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>
